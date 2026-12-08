@@ -22,10 +22,10 @@ mark.hl { background: linear-gradient(transparent 58%, var(--hl) 58%); color: in
 .hero__stage { position: sticky; top: 0; height: 100svh; overflow: hidden; isolation: isolate;
   background: linear-gradient(180deg, #f6e9cf 0%, #fbf5e9 58%, #f1e5cc 100%); }
 .sky { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
-.sun { position: absolute; width: clamp(90px, 11vw, 170px); aspect-ratio: 1; border-radius: 50%;
+.sun { position: absolute; width: clamp(80px, 8vw, 130px); aspect-ratio: 1; border-radius: 50%;
   background: radial-gradient(circle, #ffd56b 0 52%, rgba(255,213,107,.35) 53% 64%, rgba(255,213,107,0) 65%);
   /* rises on the right (morning, RTL start) and arcs to the left */
-  right: calc(8% + var(--sun, 0) * 70%); top: calc(34% - sin(var(--sun, 0) * 180deg) * 24%); translate: 50% -50%; }
+  right: calc(1% + var(--sun, 0) * 74%); top: calc(19% - sin(var(--sun, 0) * 180deg) * 8%); translate: 50% -50%; }
 .hill { position: absolute; left: -10%; right: -10%; border-radius: 50% 50% 0 0; }
 .hill--a { bottom: -62vh; height: 86vh; background: #cfdcb0; }
 .hill--b { bottom: -70vh; height: 84vh; left: 30%; right: -30%; background: #b9cd94; }
